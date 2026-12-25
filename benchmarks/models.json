@@ -1,0 +1,20 @@
+{
+  "mobilenetv2_050_Opset18.onnx": {
+    "revision": "1ded95efc426208e50ff46478f53674dab1a1c9b",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/onnxmodelzoo/mobilenetv2_050_Opset18/resolve/1ded95efc426208e50ff46478f53674dab1a1c9b/mobilenetv2_050_Opset18.onnx",
+    "sha256": "9ceafcb216350dff302870f3077e6c2995738428ac1af3bc14403ee229e23f42"
+  },
+  "squeezenet1_0_Opset18.onnx": {
+    "revision": "ab388730595c2e14015fa9e3fcf5436b29847627",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/onnxmodelzoo/squeezenet1_0_Opset18/resolve/ab388730595c2e14015fa9e3fcf5436b29847627/squeezenet1_0_Opset18.onnx",
+    "sha256": "09cf613d9f786d63734e715490da4bf94fc5589dae51043556a37fd5fdb43dec"
+  },
+  "squeezenet1_1_Opset18.onnx": {
+    "revision": "38d417bab49b8ff2de0ac7cc8a6af82ba0d821ea",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/onnxmodelzoo/squeezenet1_1_Opset18/resolve/38d417bab49b8ff2de0ac7cc8a6af82ba0d821ea/squeezenet1_1_Opset18.onnx",
+    "sha256": "8158833af025e7802fdf17b1f1d09a72a02bb3fee05615340739e013330eb98a"
+  }
+}

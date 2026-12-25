@@ -1,0 +1,23 @@
+{
+  "googlenet_Opset18.onnx": {
+    "revision": "b9e5ddc2965522dbe959c3d5f0a62684a9741923",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/onnxmodelzoo/googlenet_Opset18/resolve/b9e5ddc2965522dbe959c3d5f0a62684a9741923/googlenet_Opset18.onnx",
+    "sha256": "d4c7e6715f7160ba18e2cecb7580fdcd821da27ec5791bd5d48ae66584754afb",
+    "screen_only": false
+  },
+  "inception_v3_Opset18_timm.onnx": {
+    "revision": "e25b68f0e85fa5ade133382ff552de856012e721",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/onnxmodelzoo/inception_v3_Opset18_timm/resolve/e25b68f0e85fa5ade133382ff552de856012e721/inception_v3_Opset18_timm.onnx",
+    "sha256": "c4d88a7bbcd69430b435e4ffe55fc15d5cf8ade7a03d9949df0129e1623cafb8",
+    "screen_only": false
+  },
+  "shufflenet_v2_x0_5_Opset17.onnx": {
+    "revision": "2aebf5f56db954269d048d64896d227bbced47e7",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/onnxmodelzoo/shufflenet_v2_x0_5_Opset17/resolve/2aebf5f56db954269d048d64896d227bbced47e7/shufflenet_v2_x0_5_Opset17.onnx",
+    "sha256": "65f53728e2c7e9537e8911d34bece2932f281f3b816e713c35617130770cdeda",
+    "screen_only": true
+  }
+}

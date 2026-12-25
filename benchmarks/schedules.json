@@ -1,0 +1,708 @@
+{
+  "python": "3.12.14",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "networkx": "3.6.1",
+  "onnx": "1.20.1",
+  "models": {
+    "chain.onnx": {
+      "metric": "Theoretical tensor memory simulation (bytes), not hardware RAM",
+      "budget_bytes": 200,
+      "settings": {
+        "algorithm": "all",
+        "beam_width": 4,
+        "max_candidates": 100000,
+        "max_nodes": 8,
+        "timeout": null
+      },
+      "strategies": {
+        "baseline": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.0001499900026828982,
+          "gap_bytes": 0
+        },
+        "greedy": {
+          "status": "complete",
+          "explored_candidates": 2,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.00018893300148192793,
+          "gap_bytes": 0
+        },
+        "beam": {
+          "status": "complete",
+          "explored_candidates": 2,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 7.94080006016884e-05,
+          "gap_bytes": 0
+        },
+        "exhaustive": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.0004128599975956604,
+          "gap_bytes": 0
+        }
+      },
+      "recommended_strategy": "baseline",
+      "recommendation": {
+        "status": "complete",
+        "explored_candidates": 1,
+        "order": [
+          0,
+          1
+        ],
+        "proven_optimal": true,
+        "budget_satisfied": true,
+        "peak_step": 1,
+        "peak_activation_bytes": 32,
+        "activation_saved_bytes": 0,
+        "activation_reduction_percent": 0.0,
+        "peak_total_bytes": 48,
+        "total_saved_bytes": 0,
+        "total_reduction_percent": 0.0,
+        "elapsed_seconds": 0.0001499900026828982,
+        "gap_bytes": 0
+      },
+      "sha256": "25aa98ebb9a9963f7197f3d37f9c94303b00e7fc099e391320c6c33af857b02e"
+    },
+    "diamond.onnx": {
+      "metric": "Theoretical tensor memory simulation (bytes), not hardware RAM",
+      "budget_bytes": 200,
+      "settings": {
+        "algorithm": "all",
+        "beam_width": 4,
+        "max_candidates": 100000,
+        "max_nodes": 8,
+        "timeout": null
+      },
+      "strategies": {
+        "baseline": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 3,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 4.795899803866632e-05,
+          "gap_bytes": 0
+        },
+        "greedy": {
+          "status": "complete",
+          "explored_candidates": 5,
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 3,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.00012319999950705096,
+          "gap_bytes": 0
+        },
+        "beam": {
+          "status": "complete",
+          "explored_candidates": 7,
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 3,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.00010293199738953263,
+          "gap_bytes": 0
+        },
+        "exhaustive": {
+          "status": "complete",
+          "explored_candidates": 2,
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 3,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.00021214600201346911,
+          "gap_bytes": 0
+        }
+      },
+      "recommended_strategy": "baseline",
+      "recommendation": {
+        "status": "complete",
+        "explored_candidates": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "proven_optimal": true,
+        "budget_satisfied": true,
+        "peak_step": 3,
+        "peak_activation_bytes": 48,
+        "activation_saved_bytes": 0,
+        "activation_reduction_percent": 0.0,
+        "peak_total_bytes": 48,
+        "total_saved_bytes": 0,
+        "total_reduction_percent": 0.0,
+        "elapsed_seconds": 4.795899803866632e-05,
+        "gap_bytes": 0
+      },
+      "sha256": "2119c6c993fbdbd26c1abde0be30a2c5197ffef66ceae858680809c03dbda0fe"
+    },
+    "split.onnx": {
+      "metric": "Theoretical tensor memory simulation (bytes), not hardware RAM",
+      "budget_bytes": 200,
+      "settings": {
+        "algorithm": "all",
+        "beam_width": 4,
+        "max_candidates": 100000,
+        "max_nodes": 8,
+        "timeout": null
+      },
+      "strategies": {
+        "baseline": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 36,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 4.2548999772407115e-05,
+          "gap_bytes": 0
+        },
+        "greedy": {
+          "status": "complete",
+          "explored_candidates": 2,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 36,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 6.16450015513692e-05,
+          "gap_bytes": 0
+        },
+        "beam": {
+          "status": "complete",
+          "explored_candidates": 2,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 36,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 5.6054999731713906e-05,
+          "gap_bytes": 0
+        },
+        "exhaustive": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 32,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 36,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 9.441599831916392e-05,
+          "gap_bytes": 0
+        }
+      },
+      "recommended_strategy": "baseline",
+      "recommendation": {
+        "status": "complete",
+        "explored_candidates": 1,
+        "order": [
+          0,
+          1
+        ],
+        "proven_optimal": true,
+        "budget_satisfied": true,
+        "peak_step": 1,
+        "peak_activation_bytes": 32,
+        "activation_saved_bytes": 0,
+        "activation_reduction_percent": 0.0,
+        "peak_total_bytes": 36,
+        "total_saved_bytes": 0,
+        "total_reduction_percent": 0.0,
+        "elapsed_seconds": 4.2548999772407115e-05,
+        "gap_bytes": 0
+      },
+      "sha256": "e73aded821fb9efd0ca6e0e45e878e5e829f83a0278cef59f2c0943784bfd449"
+    },
+    "multi.onnx": {
+      "metric": "Theoretical tensor memory simulation (bytes), not hardware RAM",
+      "budget_bytes": 200,
+      "settings": {
+        "algorithm": "all",
+        "beam_width": 4,
+        "max_candidates": 100000,
+        "max_nodes": 8,
+        "timeout": null
+      },
+      "strategies": {
+        "baseline": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 4.361199898994528e-05,
+          "gap_bytes": 0
+        },
+        "greedy": {
+          "status": "complete",
+          "explored_candidates": 3,
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 6.895899787195958e-05,
+          "gap_bytes": 0
+        },
+        "beam": {
+          "status": "complete",
+          "explored_candidates": 3,
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 6.495100024039857e-05,
+          "gap_bytes": 0
+        },
+        "exhaustive": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 1,
+          "peak_activation_bytes": 48,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 48,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.00014772599752177484,
+          "gap_bytes": 0
+        }
+      },
+      "recommended_strategy": "baseline",
+      "recommendation": {
+        "status": "complete",
+        "explored_candidates": 1,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "proven_optimal": true,
+        "budget_satisfied": true,
+        "peak_step": 1,
+        "peak_activation_bytes": 48,
+        "activation_saved_bytes": 0,
+        "activation_reduction_percent": 0.0,
+        "peak_total_bytes": 48,
+        "total_saved_bytes": 0,
+        "total_reduction_percent": 0.0,
+        "elapsed_seconds": 4.361199898994528e-05,
+        "gap_bytes": 0
+      },
+      "sha256": "e57ef90567d522e92064803e851680d9432b8d72511330c80494428e35e3a77c"
+    },
+    "branches.onnx": {
+      "metric": "Theoretical tensor memory simulation (bytes), not hardware RAM",
+      "budget_bytes": 200,
+      "settings": {
+        "algorithm": "all",
+        "beam_width": 4,
+        "max_candidates": 100000,
+        "max_nodes": 8,
+        "timeout": null
+      },
+      "strategies": {
+        "baseline": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "proven_optimal": false,
+          "budget_satisfied": false,
+          "peak_step": 2,
+          "peak_activation_bytes": 132,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 260,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 5.8259000070393085e-05,
+          "gap_bytes": 60
+        },
+        "greedy": {
+          "status": "complete",
+          "explored_candidates": 7,
+          "order": [
+            0,
+            2,
+            1,
+            3,
+            4
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 2,
+          "peak_activation_bytes": 72,
+          "activation_saved_bytes": 60,
+          "activation_reduction_percent": 45.45454545454545,
+          "peak_total_bytes": 200,
+          "total_saved_bytes": 60,
+          "total_reduction_percent": 23.076923076923077,
+          "elapsed_seconds": 0.00013011300325160846,
+          "gap_bytes": 0
+        },
+        "beam": {
+          "status": "complete",
+          "explored_candidates": 20,
+          "order": [
+            1,
+            3,
+            0,
+            2,
+            4
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 2,
+          "peak_activation_bytes": 72,
+          "activation_saved_bytes": 60,
+          "activation_reduction_percent": 45.45454545454545,
+          "peak_total_bytes": 200,
+          "total_saved_bytes": 60,
+          "total_reduction_percent": 23.076923076923077,
+          "elapsed_seconds": 0.00015122300101211295,
+          "gap_bytes": 0
+        },
+        "exhaustive": {
+          "status": "complete",
+          "explored_candidates": 6,
+          "order": [
+            0,
+            2,
+            1,
+            3,
+            4
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": true,
+          "peak_step": 2,
+          "peak_activation_bytes": 72,
+          "activation_saved_bytes": 60,
+          "activation_reduction_percent": 45.45454545454545,
+          "peak_total_bytes": 200,
+          "total_saved_bytes": 60,
+          "total_reduction_percent": 23.076923076923077,
+          "elapsed_seconds": 0.0004754069996124599,
+          "gap_bytes": 0
+        }
+      },
+      "recommended_strategy": "greedy",
+      "recommendation": {
+        "status": "complete",
+        "explored_candidates": 7,
+        "order": [
+          0,
+          2,
+          1,
+          3,
+          4
+        ],
+        "proven_optimal": true,
+        "budget_satisfied": true,
+        "peak_step": 2,
+        "peak_activation_bytes": 72,
+        "activation_saved_bytes": 60,
+        "activation_reduction_percent": 45.45454545454545,
+        "peak_total_bytes": 200,
+        "total_saved_bytes": 60,
+        "total_reduction_percent": 23.076923076923077,
+        "elapsed_seconds": 0.00013011300325160846,
+        "gap_bytes": 0
+      },
+      "sha256": "1d2f6c74b9cf50c68ac2c01cbbacff4c6fcd06fdeb771101db1843dc17bb42f7"
+    },
+    "asymmetric.onnx": {
+      "metric": "Theoretical tensor memory simulation (bytes), not hardware RAM",
+      "budget_bytes": 200,
+      "settings": {
+        "algorithm": "all",
+        "beam_width": 4,
+        "max_candidates": 100000,
+        "max_nodes": 8,
+        "timeout": null
+      },
+      "strategies": {
+        "baseline": {
+          "status": "complete",
+          "explored_candidates": 1,
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": false,
+          "peak_step": 2,
+          "peak_activation_bytes": 72,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 216,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 5.222699837759137e-05,
+          "gap_bytes": 0
+        },
+        "greedy": {
+          "status": "complete",
+          "explored_candidates": 5,
+          "order": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "proven_optimal": false,
+          "budget_satisfied": false,
+          "peak_step": 2,
+          "peak_activation_bytes": 84,
+          "activation_saved_bytes": -12,
+          "activation_reduction_percent": -16.666666666666668,
+          "peak_total_bytes": 228,
+          "total_saved_bytes": -12,
+          "total_reduction_percent": -5.555555555555555,
+          "elapsed_seconds": 8.529900151188485e-05,
+          "gap_bytes": 12
+        },
+        "beam": {
+          "status": "complete",
+          "explored_candidates": 11,
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": false,
+          "peak_step": 2,
+          "peak_activation_bytes": 72,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 216,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.00010636799925123341,
+          "gap_bytes": 0
+        },
+        "exhaustive": {
+          "status": "complete",
+          "explored_candidates": 3,
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "proven_optimal": true,
+          "budget_satisfied": false,
+          "peak_step": 2,
+          "peak_activation_bytes": 72,
+          "activation_saved_bytes": 0,
+          "activation_reduction_percent": 0.0,
+          "peak_total_bytes": 216,
+          "total_saved_bytes": 0,
+          "total_reduction_percent": 0.0,
+          "elapsed_seconds": 0.0007440080007654615,
+          "gap_bytes": 0
+        }
+      },
+      "recommended_strategy": "baseline",
+      "recommendation": {
+        "status": "complete",
+        "explored_candidates": 1,
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "proven_optimal": true,
+        "budget_satisfied": false,
+        "peak_step": 2,
+        "peak_activation_bytes": 72,
+        "activation_saved_bytes": 0,
+        "activation_reduction_percent": 0.0,
+        "peak_total_bytes": 216,
+        "total_saved_bytes": 0,
+        "total_reduction_percent": 0.0,
+        "elapsed_seconds": 5.222699837759137e-05,
+        "gap_bytes": 0
+      },
+      "sha256": "a84b364427597fe22dd8a736d827c216015f2a03e3f79a5899cb364e2e03f333"
+    }
+  }
+}

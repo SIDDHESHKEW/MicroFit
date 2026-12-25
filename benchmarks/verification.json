@@ -1,0 +1,1826 @@
+[
+  {
+    "model": "chain.onnx",
+    "sha256": "25aa98ebb9a9963f7197f3d37f9c94303b00e7fc099e391320c6c33af857b02e",
+    "inputs_sha256": "3e70771a12d8dc7c00e7c07a1ff331f4e24307947931a4df2c78025907c60c9d",
+    "seed": 0,
+    "trials": 100,
+    "orders": {
+      "original": [
+        0,
+        1
+      ],
+      "optimized": [
+        0,
+        1
+      ]
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.4.2",
+      "onnxruntime": "1.24.2",
+      "provider": "CPUExecutionProvider",
+      "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "threads": 1
+    },
+    "simulated_peaks": {
+      "original": {
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 48
+      },
+      "optimized": {
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 48
+      }
+    },
+    "matched_traces": {
+      "original": 100,
+      "optimized": 100
+    },
+    "first_trial": {
+      "original": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "w": 16,
+              "x": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 16,
+            "released": [],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "MatMul",
+            "start_ns": 26334729391781,
+            "finish_ns": 26334731775372,
+            "live": {
+              "w": 16,
+              "x": 16,
+              "z": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 32,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Relu",
+            "start_ns": 26334731833340,
+            "finish_ns": 26334731912968,
+            "live": {
+              "w": 16,
+              "z": 16,
+              "y": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 32,
+            "released": [
+              "z"
+            ],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 3,
+            "operation_id": null,
+            "live": {
+              "w": 16,
+              "y": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 16,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 16
+          }
+        ],
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 48
+      },
+      "optimized": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "w": 16,
+              "x": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 16,
+            "released": [],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "MatMul",
+            "start_ns": 26334732035016,
+            "finish_ns": 26334732049914,
+            "live": {
+              "w": 16,
+              "x": 16,
+              "z": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 32,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Relu",
+            "start_ns": 26334732063800,
+            "finish_ns": 26334732070222,
+            "live": {
+              "w": 16,
+              "z": 16,
+              "y": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 32,
+            "released": [
+              "z"
+            ],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 3,
+            "operation_id": null,
+            "live": {
+              "w": 16,
+              "y": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 16,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 16
+          }
+        ],
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 48
+      }
+    },
+    "comparisons": {
+      "original_vs_reference": {
+        "y": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_reference": {
+        "y": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_original": {
+        "y": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "model": "diamond.onnx",
+    "sha256": "2119c6c993fbdbd26c1abde0be30a2c5197ffef66ceae858680809c03dbda0fe",
+    "inputs_sha256": "3e70771a12d8dc7c00e7c07a1ff331f4e24307947931a4df2c78025907c60c9d",
+    "seed": 0,
+    "trials": 100,
+    "orders": {
+      "original": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "optimized": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.4.2",
+      "onnxruntime": "1.24.2",
+      "provider": "CPUExecutionProvider",
+      "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "threads": 1
+    },
+    "simulated_peaks": {
+      "original": {
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      },
+      "optimized": {
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      }
+    },
+    "matched_traces": {
+      "original": 100,
+      "optimized": 100
+    },
+    "first_trial": {
+      "original": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "x": 16
+            },
+            "total_bytes": 16,
+            "activation_bytes": 16,
+            "released": [],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "Identity",
+            "start_ns": 26334805294869,
+            "finish_ns": 26334805304407,
+            "live": {
+              "x": 16,
+              "a": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Add",
+            "start_ns": 26334805317802,
+            "finish_ns": 26334805344302,
+            "live": {
+              "a": 16,
+              "b": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "Neg",
+            "start_ns": 26334805354120,
+            "finish_ns": 26334805385939,
+            "live": {
+              "a": 16,
+              "b": 16,
+              "c": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 48,
+            "released": [
+              "a"
+            ],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 4,
+            "operation_id": 3,
+            "operator": "Mul",
+            "start_ns": 26334805396439,
+            "finish_ns": 26334805419913,
+            "live": {
+              "b": 16,
+              "c": 16,
+              "y": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 48,
+            "released": [
+              "b",
+              "c"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 5,
+            "operation_id": null,
+            "live": {
+              "y": 16
+            },
+            "total_bytes": 16,
+            "activation_bytes": 16,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 0
+          }
+        ],
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      },
+      "optimized": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "x": 16
+            },
+            "total_bytes": 16,
+            "activation_bytes": 16,
+            "released": [],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "Identity",
+            "start_ns": 26334805464055,
+            "finish_ns": 26334805466790,
+            "live": {
+              "x": 16,
+              "a": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Add",
+            "start_ns": 26334805474475,
+            "finish_ns": 26334805960242,
+            "live": {
+              "a": 16,
+              "b": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "Neg",
+            "start_ns": 26334805983715,
+            "finish_ns": 26334805988204,
+            "live": {
+              "a": 16,
+              "b": 16,
+              "c": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 48,
+            "released": [
+              "a"
+            ],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 4,
+            "operation_id": 3,
+            "operator": "Mul",
+            "start_ns": 26334805999936,
+            "finish_ns": 26334806002130,
+            "live": {
+              "b": 16,
+              "c": 16,
+              "y": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 48,
+            "released": [
+              "b",
+              "c"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 5,
+            "operation_id": null,
+            "live": {
+              "y": 16
+            },
+            "total_bytes": 16,
+            "activation_bytes": 16,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 0
+          }
+        ],
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      }
+    },
+    "comparisons": {
+      "original_vs_reference": {
+        "y": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_reference": {
+        "y": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_original": {
+        "y": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "model": "split.onnx",
+    "sha256": "e73aded821fb9efd0ca6e0e45e878e5e829f83a0278cef59f2c0943784bfd449",
+    "inputs_sha256": "3e70771a12d8dc7c00e7c07a1ff331f4e24307947931a4df2c78025907c60c9d",
+    "seed": 0,
+    "trials": 100,
+    "orders": {
+      "original": [
+        0,
+        1
+      ],
+      "optimized": [
+        0,
+        1
+      ]
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.4.2",
+      "onnxruntime": "1.24.2",
+      "provider": "CPUExecutionProvider",
+      "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "threads": 1
+    },
+    "simulated_peaks": {
+      "original": {
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 36
+      },
+      "optimized": {
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 36
+      }
+    },
+    "matched_traces": {
+      "original": 100,
+      "optimized": 100
+    },
+    "first_trial": {
+      "original": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "limit": 4,
+              "x": 16
+            },
+            "total_bytes": 20,
+            "activation_bytes": 16,
+            "released": [],
+            "after_release_bytes": 20
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "Split",
+            "start_ns": 26334879664821,
+            "finish_ns": 26334879817146,
+            "live": {
+              "limit": 4,
+              "x": 16,
+              "l": 8,
+              "r": 8
+            },
+            "total_bytes": 36,
+            "activation_bytes": 32,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 20
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Clip",
+            "start_ns": 26334879835229,
+            "finish_ns": 26334879877578,
+            "live": {
+              "limit": 4,
+              "l": 8,
+              "r": 8,
+              "y": 8
+            },
+            "total_bytes": 28,
+            "activation_bytes": 24,
+            "released": [
+              "l"
+            ],
+            "after_release_bytes": 20
+          },
+          {
+            "step": 3,
+            "operation_id": null,
+            "live": {
+              "limit": 4,
+              "r": 8,
+              "y": 8
+            },
+            "total_bytes": 20,
+            "activation_bytes": 16,
+            "released": [
+              "r",
+              "y"
+            ],
+            "after_release_bytes": 4
+          }
+        ],
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 36
+      },
+      "optimized": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "limit": 4,
+              "x": 16
+            },
+            "total_bytes": 20,
+            "activation_bytes": 16,
+            "released": [],
+            "after_release_bytes": 20
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "Split",
+            "start_ns": 26334879959922,
+            "finish_ns": 26334879994086,
+            "live": {
+              "limit": 4,
+              "x": 16,
+              "l": 8,
+              "r": 8
+            },
+            "total_bytes": 36,
+            "activation_bytes": 32,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 20
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Clip",
+            "start_ns": 26334880041524,
+            "finish_ns": 26334880053266,
+            "live": {
+              "limit": 4,
+              "l": 8,
+              "r": 8,
+              "y": 8
+            },
+            "total_bytes": 28,
+            "activation_bytes": 24,
+            "released": [
+              "l"
+            ],
+            "after_release_bytes": 20
+          },
+          {
+            "step": 3,
+            "operation_id": null,
+            "live": {
+              "limit": 4,
+              "r": 8,
+              "y": 8
+            },
+            "total_bytes": 20,
+            "activation_bytes": 16,
+            "released": [
+              "r",
+              "y"
+            ],
+            "after_release_bytes": 4
+          }
+        ],
+        "peak_activation_bytes": 32,
+        "peak_total_bytes": 36
+      }
+    },
+    "comparisons": {
+      "original_vs_reference": {
+        "r": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        },
+        "y": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_reference": {
+        "r": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        },
+        "y": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_original": {
+        "r": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        },
+        "y": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "model": "multi.onnx",
+    "sha256": "e57ef90567d522e92064803e851680d9432b8d72511330c80494428e35e3a77c",
+    "inputs_sha256": "9456b67b535f16d560ddfd7acbfc2baf5789ab838d2a500b98f8c4a83d7d66fe",
+    "seed": 0,
+    "trials": 100,
+    "orders": {
+      "original": [
+        0,
+        1,
+        2
+      ],
+      "optimized": [
+        0,
+        1,
+        2
+      ]
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.4.2",
+      "onnxruntime": "1.24.2",
+      "provider": "CPUExecutionProvider",
+      "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "threads": 1
+    },
+    "simulated_peaks": {
+      "original": {
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      },
+      "optimized": {
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      }
+    },
+    "matched_traces": {
+      "original": 100,
+      "optimized": 100
+    },
+    "first_trial": {
+      "original": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "x": 16,
+              "other": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "Add",
+            "start_ns": 26334955865087,
+            "finish_ns": 26334955870547,
+            "live": {
+              "x": 16,
+              "other": 16,
+              "sum": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 48,
+            "released": [
+              "other",
+              "x"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Split",
+            "start_ns": 26334955882790,
+            "finish_ns": 26334955916272,
+            "live": {
+              "sum": 16,
+              "left": 8,
+              "right": 8
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [
+              "sum"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "Mul",
+            "start_ns": 26334955928766,
+            "finish_ns": 26334955931741,
+            "live": {
+              "left": 8,
+              "right": 8,
+              "product": 8
+            },
+            "total_bytes": 24,
+            "activation_bytes": 24,
+            "released": [
+              "right"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 4,
+            "operation_id": null,
+            "live": {
+              "left": 8,
+              "product": 8
+            },
+            "total_bytes": 16,
+            "activation_bytes": 16,
+            "released": [
+              "left",
+              "product"
+            ],
+            "after_release_bytes": 0
+          }
+        ],
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      },
+      "optimized": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "x": 16,
+              "other": 16
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [],
+            "after_release_bytes": 32
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "Add",
+            "start_ns": 26334956050633,
+            "finish_ns": 26334956081050,
+            "live": {
+              "x": 16,
+              "other": 16,
+              "sum": 16
+            },
+            "total_bytes": 48,
+            "activation_bytes": 48,
+            "released": [
+              "other",
+              "x"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Split",
+            "start_ns": 26334956093393,
+            "finish_ns": 26334956121465,
+            "live": {
+              "sum": 16,
+              "left": 8,
+              "right": 8
+            },
+            "total_bytes": 32,
+            "activation_bytes": 32,
+            "released": [
+              "sum"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "Mul",
+            "start_ns": 26334956132646,
+            "finish_ns": 26334956134710,
+            "live": {
+              "left": 8,
+              "right": 8,
+              "product": 8
+            },
+            "total_bytes": 24,
+            "activation_bytes": 24,
+            "released": [
+              "right"
+            ],
+            "after_release_bytes": 16
+          },
+          {
+            "step": 4,
+            "operation_id": null,
+            "live": {
+              "left": 8,
+              "product": 8
+            },
+            "total_bytes": 16,
+            "activation_bytes": 16,
+            "released": [
+              "left",
+              "product"
+            ],
+            "after_release_bytes": 0
+          }
+        ],
+        "peak_activation_bytes": 48,
+        "peak_total_bytes": 48
+      }
+    },
+    "comparisons": {
+      "original_vs_reference": {
+        "left": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        },
+        "product": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_reference": {
+        "left": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        },
+        "product": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_original": {
+        "left": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        },
+        "product": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "model": "branches.onnx",
+    "sha256": "1d2f6c74b9cf50c68ac2c01cbbacff4c6fcd06fdeb771101db1843dc17bb42f7",
+    "inputs_sha256": "ad0994f6224f157072f4e2dc7758791501808c7af5385c0c0691b0a4660f7657",
+    "seed": 0,
+    "trials": 100,
+    "orders": {
+      "original": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "optimized": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ]
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.4.2",
+      "onnxruntime": "1.24.2",
+      "provider": "CPUExecutionProvider",
+      "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "threads": 1
+    },
+    "simulated_peaks": {
+      "original": {
+        "peak_activation_bytes": 132,
+        "peak_total_bytes": 260
+      },
+      "optimized": {
+        "peak_activation_bytes": 72,
+        "peak_total_bytes": 200
+      }
+    },
+    "matched_traces": {
+      "original": 100,
+      "optimized": 100
+    },
+    "first_trial": {
+      "original": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4
+            },
+            "total_bytes": 132,
+            "activation_bytes": 4,
+            "released": [],
+            "after_release_bytes": 132
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "MatMul",
+            "start_ns": 26335067201399,
+            "finish_ns": 26335067218240,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4,
+              "a": 64
+            },
+            "total_bytes": 196,
+            "activation_bytes": 68,
+            "released": [],
+            "after_release_bytes": 196
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "Add",
+            "start_ns": 26335067232026,
+            "finish_ns": 26335067247835,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4,
+              "a": 64,
+              "b": 64
+            },
+            "total_bytes": 260,
+            "activation_bytes": 132,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 256
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "MatMul",
+            "start_ns": 26335067328345,
+            "finish_ns": 26335067339687,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "a": 64,
+              "b": 64,
+              "left": 4
+            },
+            "total_bytes": 260,
+            "activation_bytes": 132,
+            "released": [
+              "a"
+            ],
+            "after_release_bytes": 196
+          },
+          {
+            "step": 4,
+            "operation_id": 3,
+            "operator": "MatMul",
+            "start_ns": 26335067359043,
+            "finish_ns": 26335067364393,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "b": 64,
+              "left": 4,
+              "right": 4
+            },
+            "total_bytes": 200,
+            "activation_bytes": 72,
+            "released": [
+              "b"
+            ],
+            "after_release_bytes": 136
+          },
+          {
+            "step": 5,
+            "operation_id": 4,
+            "operator": "Add",
+            "start_ns": 26335067378990,
+            "finish_ns": 26335067381715,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "left": 4,
+              "right": 4,
+              "y": 4
+            },
+            "total_bytes": 140,
+            "activation_bytes": 12,
+            "released": [
+              "left",
+              "right"
+            ],
+            "after_release_bytes": 132
+          },
+          {
+            "step": 6,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "y": 4
+            },
+            "total_bytes": 132,
+            "activation_bytes": 4,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 128
+          }
+        ],
+        "peak_activation_bytes": 132,
+        "peak_total_bytes": 260
+      },
+      "optimized": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4
+            },
+            "total_bytes": 132,
+            "activation_bytes": 4,
+            "released": [],
+            "after_release_bytes": 132
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "MatMul",
+            "start_ns": 26335067444262,
+            "finish_ns": 26335067448450,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4,
+              "a": 64
+            },
+            "total_bytes": 196,
+            "activation_bytes": 68,
+            "released": [],
+            "after_release_bytes": 196
+          },
+          {
+            "step": 2,
+            "operation_id": 2,
+            "operator": "MatMul",
+            "start_ns": 26335067457507,
+            "finish_ns": 26335067459991,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4,
+              "a": 64,
+              "left": 4
+            },
+            "total_bytes": 200,
+            "activation_bytes": 72,
+            "released": [
+              "a"
+            ],
+            "after_release_bytes": 136
+          },
+          {
+            "step": 3,
+            "operation_id": 1,
+            "operator": "Add",
+            "start_ns": 26335067468667,
+            "finish_ns": 26335067473266,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "x": 4,
+              "left": 4,
+              "b": 64
+            },
+            "total_bytes": 200,
+            "activation_bytes": 72,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 196
+          },
+          {
+            "step": 4,
+            "operation_id": 3,
+            "operator": "MatMul",
+            "start_ns": 26335067527768,
+            "finish_ns": 26335067534130,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "left": 4,
+              "b": 64,
+              "right": 4
+            },
+            "total_bytes": 200,
+            "activation_bytes": 72,
+            "released": [
+              "b"
+            ],
+            "after_release_bytes": 136
+          },
+          {
+            "step": 5,
+            "operation_id": 4,
+            "operator": "Add",
+            "start_ns": 26335067545401,
+            "finish_ns": 26335067547244,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "left": 4,
+              "right": 4,
+              "y": 4
+            },
+            "total_bytes": 140,
+            "activation_bytes": 12,
+            "released": [
+              "left",
+              "right"
+            ],
+            "after_release_bytes": 132
+          },
+          {
+            "step": 6,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "y": 4
+            },
+            "total_bytes": 132,
+            "activation_bytes": 4,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 128
+          }
+        ],
+        "peak_activation_bytes": 72,
+        "peak_total_bytes": 200
+      }
+    },
+    "comparisons": {
+      "original_vs_reference": {
+        "y": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "exact": false,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 6.103515625e-05,
+          "max_relative_error": 1.9219200750317598e-06,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_reference": {
+        "y": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "exact": false,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 6.103515625e-05,
+          "max_relative_error": 1.9219200750317598e-06,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_original": {
+        "y": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "model": "asymmetric.onnx",
+    "sha256": "a84b364427597fe22dd8a736d827c216015f2a03e3f79a5899cb364e2e03f333",
+    "inputs_sha256": "ad0994f6224f157072f4e2dc7758791501808c7af5385c0c0691b0a4660f7657",
+    "seed": 0,
+    "trials": 100,
+    "orders": {
+      "original": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "optimized": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.4.2",
+      "onnxruntime": "1.24.2",
+      "provider": "CPUExecutionProvider",
+      "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "threads": 1
+    },
+    "simulated_peaks": {
+      "original": {
+        "peak_activation_bytes": 72,
+        "peak_total_bytes": 216
+      },
+      "optimized": {
+        "peak_activation_bytes": 72,
+        "peak_total_bytes": 216
+      }
+    },
+    "matched_traces": {
+      "original": 100,
+      "optimized": 100
+    },
+    "first_trial": {
+      "original": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4
+            },
+            "total_bytes": 148,
+            "activation_bytes": 4,
+            "released": [],
+            "after_release_bytes": 148
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "MatMul",
+            "start_ns": 26335146064138,
+            "finish_ns": 26335146075239,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4,
+              "expanded": 64
+            },
+            "total_bytes": 212,
+            "activation_bytes": 68,
+            "released": [],
+            "after_release_bytes": 212
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "MatMul",
+            "start_ns": 26335146089285,
+            "finish_ns": 26335146093924,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4,
+              "expanded": 64,
+              "small": 4
+            },
+            "total_bytes": 216,
+            "activation_bytes": 72,
+            "released": [
+              "expanded"
+            ],
+            "after_release_bytes": 152
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "Add",
+            "start_ns": 26335146104554,
+            "finish_ns": 26335146110986,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4,
+              "small": 4,
+              "side": 16
+            },
+            "total_bytes": 168,
+            "activation_bytes": 24,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 164
+          },
+          {
+            "step": 4,
+            "operation_id": 3,
+            "operator": "Add",
+            "start_ns": 26335146120754,
+            "finish_ns": 26335146123429,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "small": 4,
+              "side": 16,
+              "y": 16
+            },
+            "total_bytes": 180,
+            "activation_bytes": 36,
+            "released": [
+              "side",
+              "small"
+            ],
+            "after_release_bytes": 160
+          },
+          {
+            "step": 5,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "y": 16
+            },
+            "total_bytes": 160,
+            "activation_bytes": 16,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 144
+          }
+        ],
+        "peak_activation_bytes": 72,
+        "peak_total_bytes": 216
+      },
+      "optimized": {
+        "metric": "Live tensor store payload bytes, excluding physical RAM and temporary allocations",
+        "trace": [
+          {
+            "step": 0,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4
+            },
+            "total_bytes": 148,
+            "activation_bytes": 4,
+            "released": [],
+            "after_release_bytes": 148
+          },
+          {
+            "step": 1,
+            "operation_id": 0,
+            "operator": "MatMul",
+            "start_ns": 26335146173091,
+            "finish_ns": 26335146177019,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4,
+              "expanded": 64
+            },
+            "total_bytes": 212,
+            "activation_bytes": 68,
+            "released": [],
+            "after_release_bytes": 212
+          },
+          {
+            "step": 2,
+            "operation_id": 1,
+            "operator": "MatMul",
+            "start_ns": 26335146185946,
+            "finish_ns": 26335146188480,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4,
+              "expanded": 64,
+              "small": 4
+            },
+            "total_bytes": 216,
+            "activation_bytes": 72,
+            "released": [
+              "expanded"
+            ],
+            "after_release_bytes": 152
+          },
+          {
+            "step": 3,
+            "operation_id": 2,
+            "operator": "Add",
+            "start_ns": 26335146196666,
+            "finish_ns": 26335146199882,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "x": 4,
+              "small": 4,
+              "side": 16
+            },
+            "total_bytes": 168,
+            "activation_bytes": 24,
+            "released": [
+              "x"
+            ],
+            "after_release_bytes": 164
+          },
+          {
+            "step": 4,
+            "operation_id": 3,
+            "operator": "Add",
+            "start_ns": 26335146206975,
+            "finish_ns": 26335146208889,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "small": 4,
+              "side": 16,
+              "y": 16
+            },
+            "total_bytes": 180,
+            "activation_bytes": 36,
+            "released": [
+              "side",
+              "small"
+            ],
+            "after_release_bytes": 160
+          },
+          {
+            "step": 5,
+            "operation_id": null,
+            "live": {
+              "wide": 64,
+              "column": 64,
+              "narrow": 16,
+              "y": 16
+            },
+            "total_bytes": 160,
+            "activation_bytes": 16,
+            "released": [
+              "y"
+            ],
+            "after_release_bytes": 144
+          }
+        ],
+        "peak_activation_bytes": 72,
+        "peak_total_bytes": 216
+      }
+    },
+    "comparisons": {
+      "original_vs_reference": {
+        "y": {
+          "shape": [
+            1,
+            4
+          ],
+          "dtype": "float32",
+          "exact": false,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 3.0517578125e-05,
+          "max_relative_error": 1.7661313581391193e-07,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_reference": {
+        "y": {
+          "shape": [
+            1,
+            4
+          ],
+          "dtype": "float32",
+          "exact": false,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 3.0517578125e-05,
+          "max_relative_error": 1.7661313581391193e-07,
+          "first_mismatch": null
+        }
+      },
+      "optimized_vs_original": {
+        "y": {
+          "shape": [
+            1,
+            4
+          ],
+          "dtype": "float32",
+          "exact": true,
+          "passed": true,
+          "atol": 2e-05,
+          "rtol": 1e-05,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "first_mismatch": null
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  }
+]
